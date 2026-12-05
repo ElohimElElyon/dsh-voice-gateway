@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Voice Gateway",
+    "description": "Cloud speech-to-text add-on for Voice input - offloads transcription to cloud STT providers.",
+    "detail": "meta/detail.md"
+  }
+}
