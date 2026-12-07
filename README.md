@@ -6,4 +6,6 @@ Cloud speech-to-text gateway for DeepSeek Harness (`dsh web`) Voice input - offl
 dsh plugin --profile web add "github:ElohimElElyon/dsh-voice-gateway#main"
 ```
 
-Currently supports Vercel AI Gateway (works well with its monthly free credits)
+Currently supports Vercel AI Gateway (works well with its monthly free credits).
+
+![dsh-voice-gateway preview](./preview.png)
